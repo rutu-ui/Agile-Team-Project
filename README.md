@@ -21,3 +21,4 @@ This project is developed as part of Agile practical assignment to understand te
 
 - main: Stable code
 - feature branches: Individual features
+login feature developed by the team.
